@@ -8,7 +8,7 @@ public class Magazzino {
         prodotti.add(new Prodotto("Quaderno", 3.00, 40));
         prodotti.add(new ProdottoAlimentare("Latte", 1.80, 20, "15/12/2026"));
         prodotti.add(new ProdottoElettronico("Cuffie BT", 49.90, 5, 24));
-
+        prodotti.add(new ProdottoAbbigliamento("Adidas", 23.90, 10, "XL"));
         // 1. Stampa tutti i prodotti
         for (int i = 0; i < prodotti.size(); i++) {
             System.out.println(prodotti.get(i));
